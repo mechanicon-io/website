@@ -1,3 +1,26 @@
+year_2026:
+  date: 2026-10-17
+  cover_image: '/assets/images/history/2026.webp'
+  venue:
+    name: Saalbau Bornheim
+    city: Frankfurt am Main
+    address: Arnsburger Str. 24, Frankfurt am Main
+  links:
+    - title: "C-Radar Oktober 2026: Frankfurter Buchmesse, mechanische Tastaturen und die Mechanicon"
+      url: https://www.c-radar.de/2026/10/c-radar-oktober-2026-frankfurter-buchmesse-mechanische-tastaturen-und-die-mechanicon/
+    - title: "YouTube Short: Mechanicon 2026"
+      url: https://www.youtube.com/shorts/yyapISHsPh4
+    - title: Mechanicon 2026 Gallery by Guuuf
+      url: https://photos.icloud.com/shared/album/059u5sRCT6AXSPsdRrMlSsiCQ/
+    - title: Mechanicon 2026 Gallery by You Chen
+      url: https://u.pcloud.link/publink/show?code=kZoWQbJZG2UB4VjiLv0YJ2pN6FMjKhT13YDV
+    - title: Mechanicon 2026 Gallery by Omegaswitch
+      url: https://photos.google.com/share/AF1QipP91KOGK_ESgiqlI0H-JMUk688b-Vy8OWSjgO8Bjn_dgnrjZoa58RAo8g3slFh0lQ?pli=1&key=SGR2aEt1ODRYRlR1TDhSOEdlelk1U01zS29WalFn
+    - title: Mechanicon 2026 Gallery by fleaz
+      url: https://gallery.fleaz.me/mechanicon_2026/
+    - title: "Cherry MX Emerald Reef Switch - World Release auf Mechanicon 2026!"
+      url: https://inputgear.de/blogs/news/cherry-mx-emerald-reef-mechanicon-2026
+  tito_rsvps: 843
 year_2025:
   date: 2025-10-11
   cover_image: '/assets/images/history/2025.webp'
