@@ -62,3 +62,7 @@
   website: "https://www.hator.com"
   image_path: "./assets/images/sponsors/hator.png"
   box_background: "pure-white"
+- name: 42keebs
+  website: "https://42keebs.eu"
+  image_path: "./assets/images/sponsors/42keebs-2026.png"
+  box_background: "pure-white"
